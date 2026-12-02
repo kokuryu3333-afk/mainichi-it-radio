@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毎日ITラジオ</title>
+<meta name="description" content="AIの今を、看板娘のマイがお昼にお届けするニュースラジオ。サイバー、研究、身近なITの話題を数本、数分で。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="毎日ITラジオ">
+<meta property="og:title" content="毎日ITラジオ | 毎日のAIニュースを、マイの声で">
+<meta property="og:description" content="AIの今を、看板娘のマイがお昼にお届けするニュースラジオ。サイバー、研究、身近なITの話題を数本、数分で。">
+<meta property="og:image" content="https://kokuryu3333-afk.github.io/mainichi-it-radio/share/2026-12-02-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://kokuryu3333-afk.github.io/mainichi-it-radio/">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root{
+    --green:#2e5d3a; --green-dark:#22392b; --green-soft:#e8f2ea;
+    --ink:#1c2420; --muted:#5c6a61; --line:#d7e2d9; --accent:#e8a13a;
+    --bg:#f6f8f6; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--green-dark);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  header img.logo{width:40px;height:40px}
+  header .name{font-size:22px;font-weight:700;letter-spacing:.04em}
+  header .tagline{font-size:12.5px;opacity:.85}
+  .onair{margin-left:auto;background:#c0392b;color:#fff;font-size:11px;font-weight:700;
+    padding:4px 10px;border-radius:999px;letter-spacing:.12em;display:flex;align-items:center;gap:6px}
+  .onair i{width:8px;height:8px;border-radius:50%;background:#fff;display:inline-block;animation:blink 1.6s infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  main{max-width:1020px;margin:0 auto;padding:18px 14px 40px}
+  .layout{display:grid;grid-template-columns:300px 1fr;gap:18px}
+  @media (max-width:760px){.layout{grid-template-columns:1fr}}
+  .caster{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .caster img{width:100%;display:block}
+  .caster .cap{padding:10px 12px;font-size:12.5px;color:var(--muted)}
+  .caster .cap b{color:var(--green);font-size:14px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .ephead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .ephead select{font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .ephead .dur{color:var(--muted);font-size:13px}
+  h1{font-size:19px;margin:12px 0 4px;line-height:1.5}
+  .controls{display:flex;align-items:center;gap:12px;margin:14px 0 6px}
+  #playBtn{width:58px;height:58px;border-radius:50%;border:none;background:var(--green);color:#fff;
+    font-size:24px;cursor:pointer;flex:none}
+  #playBtn:hover{background:#38734a}
+  .seek{flex:1}
+  input[type=range]{width:100%;accent-color:var(--green)}
+  .times{font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+  .subtitle{margin:12px 0;padding:12px 14px;background:var(--green-soft);border-radius:10px;
+    font-size:16.5px;line-height:1.7;min-height:3.2em;font-weight:600}
+  .toc{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px}
+  .toc button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;
+    font-size:12.5px;cursor:pointer}
+  .toc button.on{background:var(--green);color:#fff;border-color:var(--green)}
+  section.news{border-top:1px solid var(--line);padding:12px 2px 4px;margin-top:10px}
+  section.news h2{font-size:16px;margin:0 0 6px;color:var(--green-dark)}
+  section.news ul{margin:6px 0 8px;padding-left:1.2em;font-size:13.5px;color:#33413a;line-height:1.65}
+  .lines p{margin:0;padding:7px 10px;border-radius:8px;font-size:14.5px;line-height:1.75;cursor:pointer;color:#41534a}
+  .lines p:hover{background:#f0f5f1}
+  .lines p.on{background:var(--green-soft);color:var(--ink);font-weight:600}
+  .src{font-size:12.5px;margin:4px 0 8px}
+  .src a{color:var(--green)}
+  footer{max-width:1020px;margin:0 auto;padding:0 14px 34px;color:var(--muted);font-size:12.5px;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="logo.svg" alt="">
+  <div>
+    <div class="name" id="sname">毎日ITラジオ</div>
+    <div class="tagline" id="stagline">毎日のAIニュースを、マイの声で</div>
+  </div>
+  <div class="onair"><i></i>ON AIR</div>
+</header>
+<main>
+  <div class="layout">
+    <div class="caster">
+      <img id="charImg" src="character/base.png" alt="看板娘マイ">
+      <div class="cap"><b id="casterName">マイ</b><br><span id="charNote">看板娘のマイがお届けします。</span></div>
+    </div>
+    <div class="panel">
+      <div class="ephead">
+        <select id="epSel" aria-label="放送日"></select>
+        <span class="dur" id="epDur"></span>
+      </div>
+      <h1 id="epTitle">読み込み中…</h1>
+      <div class="controls">
+        <button id="playBtn" aria-label="再生・一時停止">▶</button>
+        <div class="seek">
+          <input type="range" id="seek" min="0" max="1000" value="0">
+          <div class="times"><span id="tCur">0:00</span><span id="tAll">0:00</span></div>
+        </div>
+      </div>
+      <div class="subtitle" id="subtitle">再生ボタンを押すと、マイの声でニュースが始まります。</div>
+      <nav class="toc" id="toc"></nav>
+      <div id="sections"></div>
+      <audio id="audio" preload="metadata"></audio>
+    </div>
+  </div>
+</main>
+<footer>
+  <div id="sdesc"></div>
+  <div id="credits"></div>
+</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let STATION = {}, EP = null, EPS = [], curLine = -1;
+const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+
+async function getJSON(u){ const r = await fetch(u, {cache:"no-store"}); return r.json(); }
+
+async function init(){
+  try{
+    STATION = await getJSON("station.json");
+    $("sname").textContent = STATION.name || "毎日ITラジオ";
+    $("stagline").textContent = STATION.tagline || "";
+    $("sdesc").textContent = STATION.description || "";
+    $("credits").textContent = (STATION.credits || []).join("／");
+    if (STATION.caster) $("casterName").textContent = STATION.caster;
+    document.title = STATION.name || document.title;
+  }catch(e){}
+  try{
+    const ch = await getJSON((STATION.character && STATION.character.pack) || "character/character.json");
+    if (ch && ch.idle) $("charImg").src = "character/" + ch.idle;
+    if (ch && ch.note) $("charNote").textContent = ch.note;
+  }catch(e){}
+  EPS = await getJSON(STATION.episodes || "episodes.json");
+  const sel = $("epSel");
+  EPS.forEach((e,i)=>{
+    const o = document.createElement("option");
+    o.value = i; o.textContent = e.date;
+    sel.appendChild(o);
+  });
+  sel.addEventListener("change", ()=> loadEp(+sel.value));
+  // ?date=YYYY-MM-DD で回を指定できる
+  const qd = new URLSearchParams(location.search).get("date");
+  let start = 0;
+  if (qd){ const i = EPS.findIndex(e=>e.date===qd); if (i>=0) start = i; }
+  sel.value = start;
+  loadEp(start);
+}
+
+async function loadEp(i){
+  const meta = EPS[i]; if(!meta) return;
+  const lang = (STATION.language || "ja");
+  EP = await getJSON(`episodes/${meta.date}-${lang}.json`);
+  const info = meta[lang] || meta;
+  $("epTitle").textContent = info.title || EP.title || "";
+  $("epDur").textContent = EP.seconds ? "約" + fmt(EP.seconds) : "";
+  $("tAll").textContent = fmt(EP.seconds || 0);
+  const audio = $("audio");
+  audio.src = EP.audio || `audio/${meta.date}-${lang}.mp3`;
+  curLine = -1;
+  buildSections();
+  $("subtitle").textContent = "再生ボタンを押すと、マイの声でニュースが始まります。";
+}
+
+function buildSections(){
+  const box = $("sections"); box.innerHTML = "";
+  const toc = $("toc"); toc.innerHTML = "";
+  const audio = $("audio");
+  const parts = [];
+  parts.push({label:"オープニング", start: EP.segments[0].start, lines: EP.opening, part:0});
+  EP.news.forEach((n,i)=>{
+    parts.push({label:n.label, start: EP.segments[i+1].start, lines:n.lines, part:i+1, news:n});
+  });
+  parts.push({label:"クロージング", start: EP.segments[EP.segments.length-1].start, lines: EP.closing, part: EP.news.length+1});
+  parts.forEach((p,pi)=>{
+    const b = document.createElement("button");
+    b.textContent = p.label; b.dataset.part = p.part;
+    b.addEventListener("click", ()=>{ audio.currentTime = p.start + 0.01; audio.play(); });
+    toc.appendChild(b);
+    const sec = document.createElement("section");
+    sec.className = "news"; sec.dataset.part = p.part;
+    if (p.news){
+      const h = document.createElement("h2"); h.textContent = p.news.label; sec.appendChild(h);
+      if (p.news.points && p.news.points.length){
+        const ul = document.createElement("ul");
+        p.news.points.forEach(pt=>{ const li=document.createElement("li"); li.textContent = pt; ul.appendChild(li); });
+        sec.appendChild(ul);
+      }
+    }
+    const div = document.createElement("div"); div.className = "lines";
+    p.lines.forEach(ln=>{
+      const el = document.createElement("p");
+      el.textContent = ln.show;
+      el.dataset.part = p.part;
+      div.appendChild(el);
+    });
+    sec.appendChild(div);
+    if (p.news && p.news.url){
+      const s = document.createElement("div"); s.className = "src";
+      const a = document.createElement("a");
+      a.href = p.news.url; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = "出典：" + ((p.news.link && p.news.link.site) || p.news.url);
+      s.appendChild(a); sec.appendChild(s);
+    }
+    box.appendChild(sec);
+  });
+  // 字幕クリックでシーク：lines_timed と show を突き合わせる
+  const timed = EP.lines_timed || [];
+  box.querySelectorAll(".lines p").forEach(el=>{
+    el.addEventListener("click", ()=>{
+      const t = timed.find(x=>x.show === el.textContent);
+      if (t){ audio.currentTime = t.start + 0.01; audio.play(); }
+    });
+  });
+}
+
+function tick(){
+  const audio = $("audio");
+  if (!EP || !EP.lines_timed) return;
+  const t = audio.currentTime;
+  $("seek").value = EP.seconds ? Math.round(t / EP.seconds * 1000) : 0;
+  $("tCur").textContent = fmt(t);
+  let idx = -1;
+  EP.lines_timed.forEach((lt,i)=>{ if (t >= lt.start && t < lt.end) idx = i; });
+  if (idx !== curLine){
+    curLine = idx;
+    document.querySelectorAll(".lines p").forEach(p=>p.classList.remove("on"));
+    if (idx >= 0){
+      const lt = EP.lines_timed[idx];
+      $("subtitle").textContent = lt.show;
+      const ps = document.querySelectorAll(`.lines p`);
+      let count = -1, target = null;
+      ps.forEach(p=>{ if (p.textContent === lt.show){ count++; target = p; } });
+      if (target){ target.classList.add("on"); }
+      document.querySelectorAll(".toc button").forEach(b=>
+        b.classList.toggle("on", +b.dataset.part === lt.part));
+    }
+  }
+}
+
+$("playBtn").addEventListener("click", ()=>{
+  const a = $("audio");
+  if (a.paused) a.play(); else a.pause();
+});
+$("audio").addEventListener("play", ()=> $("playBtn").textContent = "⏸");
+$("audio").addEventListener("pause", ()=> $("playBtn").textContent = "▶");
+$("audio").addEventListener("timeupdate", tick);
+$("seek").addEventListener("input", e=>{
+  if (EP && EP.seconds) $("audio").currentTime = e.target.value / 1000 * EP.seconds;
+});
+init();
+</script>
+</body>
+</html>
