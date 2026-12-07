@@ -77,3 +77,4 @@ Gemini系のAIが実装した拡張を、別のAIが独立に検証する。前�
 - MAGI開発プロジェクト（CAMPFIRE、2027年1月15日まで）：https://camp-fire.jp/projects/997491/view
 - 一般向け報告（note版）：https://note.com/kurone462/n/n004da35231cd
 - 研究の継続記録（Patreon、MAGI × HARVEST Research Lab）：https://www.patreon.com/c/HARVESTResearchLab?vanity=user
+
