@@ -71,6 +71,8 @@ Gemini系のAIが実装した拡張を、別のAIが独立に検証する。前�
 
 ---
 
+## 関連リンク
+
 - 毎日ITラジオ（AIニュース番組）：https://kokuryu3333-afk.github.io/mainichi-it-radio/
 - MAGI開発プロジェクト（CAMPFIRE、2027年1月15日まで）：https://camp-fire.jp/projects/997491/view
 - 一般向け報告（note版）：https://note.com/kurone462/n/n004da35231cd
