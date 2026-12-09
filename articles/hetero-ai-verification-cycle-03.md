@@ -72,3 +72,4 @@ NEXDOOR Worksの荒井龍起です。
 - 毎日ITラジオ（AIニュース番組）：https://kokuryu3333-afk.github.io/mainichi-it-radio/
 - MAGI開発プロジェクト（CAMPFIRE、2027年1月15日まで）：https://camp-fire.jp/projects/997491/view
 - 研究の継続記録（Patreon、MAGI × HARVEST Research Lab）：https://www.patreon.com/c/HARVESTResearchLab?vanity=user
+- 一般向け報告（note版）：https://note.com/kurone462/n/nf74367ce3a12
