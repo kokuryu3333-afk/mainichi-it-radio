@@ -74,3 +74,4 @@ NEXDOOR Worksの荒井龍起です。
 - 研究の継続記録（Patreon、MAGI × HARVEST Research Lab）：https://www.patreon.com/c/HARVESTResearchLab?vanity=user
 - 一般向け報告（note版）：https://note.com/kurone462/n/nf74367ce3a12
 
+
