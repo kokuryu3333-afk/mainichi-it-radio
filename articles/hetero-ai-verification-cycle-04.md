@@ -3,7 +3,7 @@ title: "伝書鳩ゼロの異種AI会議室と、クラウドAIの「影分身�
 emoji: "🔬"
 type: "idea"
 topics: ["ai", "llm", "個人開発", "検証", "エージェント"]
-published: false
+published: true
 ---
 
 # 伝書鳩ゼロの異種AI会議室と、クラウドAIの「影分身」起動——異種AI協働の実験報告（4）
