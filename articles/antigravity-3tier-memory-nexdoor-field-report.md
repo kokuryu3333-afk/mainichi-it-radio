@@ -1,5 +1,5 @@
 ---
-title: "Google Cloud公式のAntigravity 3層メモリ記事を読んで震えた：個人開発の現場で辿り着いた「壊れないAI協働設計」が同じ構造だった話"
+title: "Google Cloud公式Antigravity 3層メモリ記事に震えた：個人開発で辿り着いた「壊れないAI協働設計」が同じだった話"
 emoji: "🌌"
 type: "tech"
 topics: ["antigravity", "googlecloud", "ai", "contextengineering", "個人開発"]
