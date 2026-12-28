@@ -1,6 +1,6 @@
 ---
 title: "「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5）"
-emoji: "🛡️"
+emoji: "🌟"
 type: "idea"
 topics: ["ai", "llm", "マルチエージェント", "個人開発", "検証"]
 published: true
