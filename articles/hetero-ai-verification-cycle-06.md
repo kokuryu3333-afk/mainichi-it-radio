@@ -49,7 +49,7 @@ NEXDOOR Works の荒井龍起です。
 
 この実行境界をプロンプトから引き剥がし、**決定論的な Python + SQLite** で隔離検証した102秒ウォークスルーがこちらです。
 
-@[youtube](pN1lrSqR4Ow)
+@[youtube](pN1LrSqR4Ow)
 
 ![NEXDOOR MAGI 9/9 Deterministic Governance Architecture Brief](/images/magi-ep06-governance-brief-light.png)
 *図1：AI Lounge 公開用の 1-Pager 技術ブリーフ（9/9 隔離OS検証スイートの実測値と誠実な適用境界）*
